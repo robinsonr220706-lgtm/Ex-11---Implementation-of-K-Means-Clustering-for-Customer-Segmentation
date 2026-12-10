@@ -18,8 +18,8 @@ To write a program to implement the K Means Clustering for Customer Segmentation
 ```
 
 Program to implement the K Means Clustering for Customer Segmentation.
-Developed by: Abhishek Kannan M
-RegisterNumber: 212224040007
+Developed by:Robinson R 
+RegisterNumber: 212224060218 
 
 ```
 ```
